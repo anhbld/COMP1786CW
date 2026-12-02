@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvEventDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnEditEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Event" />
+
+        <TextView
+            android:id="@+id/tvSessionCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Sessions: 0"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <Button
+            android:id="@+id/btnAddSession"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Session" />
+        <EditText
+            android:id="@+id/etSearchSessions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search sessions by name or description"
+            android:inputType="text"
+            android:singleLine="true" />
+
+        <ListView
+            android:id="@+id/lvSessions"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tvNoSessions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No sessions have been added yet."
+            android:gravity="center"
+            android:padding="16dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
